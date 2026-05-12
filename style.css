@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  background: #111;
+  font-family: sans-serif;
+}
+
+/* FACTORY CONTAINER */
+#factory {
+  position: relative;
+  width: 1200px;
+  display: inline-block;
+  border: 1px solid #333;
+}
+
+/* เปลี่ยน Cursor เมื่ออยู่ในโหมดตั้งค่า */
+#factory.in-setup-mode #layout {
+  cursor: crosshair;
+}
+
+#layout {
+  width: 100%;
+  display: block;
+  z-index: 1;
+}
+
+/* MACHINE DOT */
+.machine-wrap {
+  position: absolute;
+  transform: translate(-50%, -50%); /* จัดกึ่งกลางจุดที่พิกัดคลิก */
+  cursor: grab;
+  z-index: 10;
+  user-select: none;
+  text-align: center;
+}
+
+.machine-wrap:active {
+  cursor: grabbing;
+}
+
+.machine {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 auto;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.label {
+  margin-top: 2px;
+  padding: 1px 5px;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  font-size: 9px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* สีสถานะต่างๆ */
+.machine.run { background: #00ff00; box-shadow: 0 0 8px #00ff00; animation: blink 2.5s infinite; }
+.machine.stop { background: red; }
+.machine.offline { background: gray; }
+.machine.idle { background: #fbff00; animation: blink 1s infinite; }
+
+/* สไตล์พิเศษสำหรับจุดใหม่ที่ยังไม่ได้ตั้ง ID */
+.machine-wrap[id^="temp_"] .machine {
+  border: 2px dashed #fff;
+  background: #555;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}

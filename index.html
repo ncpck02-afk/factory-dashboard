@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Factory Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Summary Dashboard -->
+<div id="status-summary" style="background: rgba(0,0,0,0.8); color: white; padding: 15px; display: flex; gap: 40px; justify-content: center; font-family: sans-serif; border-bottom: 2px solid #333;">
+  <div style="text-align: center;">
+    <div style="color: #00ff00; font-weight: bold;">RUN</div>
+    <div id="count-run" style="font-size: 24px;">0</div>
+    <div id="percent-run" style="font-size: 14px; color: #aaa;">(0%)</div> <!-- เพิ่มส่วนเปอร์เซ็นต์ -->
+  </div>
+  <div style="text-align: center;">
+    <div style="color: #fbff00; font-weight: bold;">IDLE</div>
+    <div id="count-idle" style="font-size: 24px;">0</div>
+    <div id="percent-idle" style="font-size: 14px; color: #aaa;">(0%)</div> <!-- เพิ่มส่วนเปอร์เซ็นต์ -->
+  </div>
+  <div style="text-align: center;">
+    <div style="color: red; font-weight: bold;">STOP</div>
+    <div id="count-stop" style="font-size: 24px;">0</div>
+    <div id="percent-stop" style="font-size: 14px; color: #aaa;">(0%)</div> <!-- เพิ่มส่วนเปอร์เซ็นต์ -->
+  </div>
+  <div style="text-align: center;">
+    <div style="color: gray; font-weight: bold;">OFFLINE</div>
+    <div id="count-offline" style="font-size: 24px;">0</div>
+    <div id="percent-offline" style="font-size: 14px; color: #aaa;">(0%)</div> <!-- เพิ่มส่วนเปอร์เซ็นต์ -->
+  </div>
+</div>
+
+<div id="factory">
+  <img src="factory.png" id="layout">
+
+  <!-- Machine indicators -->
+
+  #ถ้าจะเปลี่ยนพิกดลบตั้งแต่ตรงนี้
+
+<div class="machine-wrap" id="m01" style="top:470.429px; left:557.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-30</div>
+</div>
+
+<div class="machine-wrap" id="m02" style="top:233.286px; left:501px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-10</div>
+</div>
+
+<div class="machine-wrap" id="m03" style="top:415.429px; left:557.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-34</div>
+</div>
+
+<div class="machine-wrap" id="m04" style="top:370.429px; left:560.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-35</div>
+</div>
+
+<div class="machine-wrap" id="m05" style="top:473.429px; left:459.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-24</div>
+</div>
+
+<div class="machine-wrap" id="m06" style="top:414.429px; left:467.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-29</div>
+</div>
+
+<div class="machine-wrap" id="m07" style="top:361.429px; left:475.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-22</div>
+</div>
+
+<div class="machine-wrap" id="m08" style="top:468.429px; left:384.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-77</div>
+</div>
+
+<div class="machine-wrap" id="m09" style="top:411.429px; left:398.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-78</div>
+</div>
+
+<div class="machine-wrap" id="m10" style="top:351.429px; left:405.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-64</div>
+</div>
+
+<div class="machine-wrap" id="m11" style="top:329.429px; left:563.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-68</div>
+</div>
+
+<div class="machine-wrap" id="m12" style="top:298.429px; left:565.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CM3-67</div>
+</div>
+
+<div class="machine-wrap" id="m13" style="top:322.429px; left:482.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-69</div>
+</div>
+
+<div class="machine-wrap" id="m14" style="top:301.429px; left:417.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-63</div>
+</div>
+
+<div class="machine-wrap" id="m15" style="top:288px; left:489.333px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-70</div>
+</div>
+
+<div class="machine-wrap" id="m16" style="top:465.429px; left:632.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-48</div>
+</div>
+
+<div class="machine-wrap" id="m17" style="top:408.429px; left:639.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-57</div>
+</div>
+
+<div class="machine-wrap" id="m18" style="top:365.429px; left:638.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-58</div>
+</div>
+
+<div class="machine-wrap" id="m19" style="top:326.429px; left:636.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-61</div>
+</div>
+
+<div class="machine-wrap" id="m20" style="top:291.143px; left:635.143px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-62</div>
+</div>
+
+<div class="machine-wrap" id="m21" style="top:246.429px; left:634.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-59</div>
+</div>
+
+<div class="machine-wrap" id="m22" style="top:205.429px; left:631.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-60</div>
+</div>
+
+<div class="machine-wrap" id="m23" style="top:265.429px; left:784.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-33</div>
+</div>
+
+<div class="machine-wrap" id="m24" style="top:506.429px; left:739.429px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-27</div>
+</div>
+
+<div class="machine-wrap" id="m25" style="top:439.429px; left:728.429px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-81</div>
+</div>
+
+<div class="machine-wrap" id="m26" style="top:382.429px; left:724.429px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-32</div>
+</div>
+
+<div class="machine-wrap" id="m27" style="top:228.429px; left:583.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-41</div>
+</div>
+
+<div class="machine-wrap" id="m28" style="top:186.429px; left:583.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-73</div>
+</div>
+
+<div class="machine-wrap" id="m29" style="top:151.429px; left:583.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-18</div>
+</div>
+
+<div class="machine-wrap" id="m30" style="top:193.286px; left:508px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-12</div>
+</div>
+
+<div class="machine-wrap" id="m31" style="top:166.286px; left:510px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-21</div>
+</div>
+
+<div class="machine-wrap" id="m32" style="top:245.286px; left:438.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-45</div>
+</div>
+
+<div class="machine-wrap" id="m33" style="top:212.286px; left:446px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-44</div>
+</div>
+
+<div class="machine-wrap" id="m34" style="top:182.286px; left:456px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-43</div>
+</div>
+
+<div class="machine-wrap" id="m35" style="top:153.286px; left:467px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-42</div>
+</div>
+
+<div class="machine-wrap" id="m36" style="top:122.286px; left:469px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-71</div>
+</div>
+
+<div class="machine-wrap" id="m37" style="top:335.429px; left:324.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-65</div>
+</div>
+
+<div class="machine-wrap" id="m38" style="top:287.429px; left:342.857px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-66</div>
+</div>
+
+<div class="machine-wrap" id="m39" style="top:246.667px; left:351px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-28</div>
+</div>
+
+<div class="machine-wrap" id="m40" style="top:211.667px; left:363px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-73</div>
+</div>
+
+<div class="machine-wrap" id="m41" style="top:182.667px; left:370px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-46</div>
+</div>
+
+<div class="machine-wrap" id="m42" style="top:150.667px; left:380px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-79</div>
+</div>
+
+<div class="machine-wrap" id="m43" style="top:120.667px; left:394px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-80</div>
+</div>
+
+<div class="machine-wrap" id="m44" style="top:329px; left:236.333px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-82</div>
+</div>
+
+<div class="machine-wrap" id="m45" style="top:275px; left:255.333px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-03</div>
+</div>
+
+<div class="machine-wrap" id="m46" style="top:206px; left:291.333px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-04</div>
+</div>
+
+<div class="machine-wrap" id="m47" style="top:164px; left:303.333px;">
+  <div class="machine"></div>
+  <div class="label">DM-P-CN3-05</div>
+</div>
+
+#ถึงตรงนี้
+
+<script src="app.js"></script>
+</body>
+</html>
